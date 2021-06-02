@@ -1,6 +1,6 @@
 
 # Student information
-|s.no|Name|Rollno|USN|
+|S.no|Name|Roll No.|USN|
 |----|----|------|---|
 |1|Akash kumar|1707|01fe20bcs300|
 |2|Aman Raj|1715|01fe20bcs323|
