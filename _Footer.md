@@ -5,7 +5,7 @@ A School in Hubbali wishes to set up a musical instrument room .To build craze a
 
 ### Musical Instument- Keyboard.
 
-### TASK 1: Results table for Individual work for Akash kumar-:
+### TASK 1: Results table for Individual work for Akash Kumar-:
 |S.NO|Link address|List the products features, what all it does(DO NOT PASTE. Write in own words)|Mechanical components|Electronic components|
 |----|------------|------------------------------------------------------------------------------|---------------------|---------------------|
 |1|https://youtu.be/vFC7ya5Q5n4|Working:  1.Servo:used for the movement of the finger and for slider.2.Wooden cardboard::on which will be mounted a finger servo.3.Aluminium flashing:holding finger servo.4.Ardino uno:takes the input reading and turn into a output- operating motor.5.Fishing pole:used as  sliding rails   |1.Aluminium flashing   2.Fishing pole  3.Tool box  4.Wooden cardboard|1. 2 servo 2.Ardrino Uno 3.usb cable 4.keyboard|
