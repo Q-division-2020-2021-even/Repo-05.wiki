@@ -13,9 +13,8 @@ A School in Hubbali wishes to set up a musical instrument room .To build craze a
 
 
 
-
-
-
+![](https://content.instructables.com/ORIG/FGC/KRHE/I8H6AIX9/FGCKRHEI8H6AIX9.jpg?auto=webp)
+![](https://i.ytimg.com/vi/-6KD3dyWLP8/maxresdefault.jpg)
 
 
 
