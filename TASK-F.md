@@ -13,14 +13,7 @@ Write (Common, unique)
 |7|It should come with a rechargeable battery.|Student|common
 |8|It must have Bluetooth connectivity.|Student|common
 
-_*Note_
-_Only common and unique items. Add both to the problem definition_
-
 Task F: Combined Problem definition for both users.
-
-_*Note_
-_Common and unique items will directly be added to the problem definition_
-_For contradictory items, discuss with your mentor regarding which one to select_
 
 Design a Musical bot for students and teachers of the school for music lessons and extracurricular activities. The Bot should play the keyboard tunes.  made up of wood or plastic whose battery life should not be more than 90 minutes. It should be durable, low maintenance cost, and should be easy to use.
 				
