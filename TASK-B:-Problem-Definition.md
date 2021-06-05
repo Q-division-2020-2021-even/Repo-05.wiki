@@ -30,6 +30,7 @@
 |9|
 |10|
 
+
 # TASK D-Common Constrains for user 1 and user 2
 |SL.NO|List of all constrains|User|Comments|
 |-----|----------------------|----|--------|
@@ -39,6 +40,7 @@
 |4|Approx 3-4 classes per week|Student|unique|
 |5|According to the space available, 2-3 musical bots can be accommodated.|Student|unique|
 |6|Yes, it should be user-based. |Student|Unique|
+
 
 
 # TASK E-Common Objectives from user 1 and user 2
@@ -53,6 +55,7 @@
 |7|It should be durable, with low maintenance cost. It should be easy to use.|Student|Common|
 |8|Yes, it should be user-based.|Student|unique|
 |9|It should come with a rechargeable battery.|Student|Common|
+
 
 
 
@@ -72,7 +75,6 @@ Write (Common, unique)
 |8|It must have Bluetooth connectivity.|Student|common
 
 # Task F: Combined Problem definition for both users.
-
 
 Design a Musical bot for students and teachers of the school for music lessons and extracurricular activities. The Bot should play the keyboard tunes.  made up of wood or plastic whose battery life should not be more than 90 minutes. It should be durable, low maintenance cost, and should be easy to use.
 				
