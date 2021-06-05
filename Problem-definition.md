@@ -17,6 +17,18 @@
 |9|What will be the total cost of the machine?|A maximum of 4,000 bucks|C|
 |10|What add-on features do you need on the keyboard?|The bot could be controlled wirelessly|F|
 # TASK B.2-QUESTIONS AND ANSWER FOR USER-1(STUDENTS)
+|SL.NO|Framing Questions|Writing Answers|Is the answer is Objective,Constraint or Function write O\F\C|
+|-----|-----------------|---------------|-------------------------------------------------------------|
+|1|
+|2|
+|3|
+|4|
+|5|
+|6|
+|7|
+|8|
+|9|
+|10|
 
 
 
