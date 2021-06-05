@@ -12,22 +12,11 @@ Write (Common, unique, Contradictory*)
 |4|It should look attractive as well as should be safe to use.|Teacher|common
 |5|It should be Black for easy cleaning purpose.|Student|unique
 |6|We will mostly use it for indoor purpose.|Student|unique
-|7|It must have a sliding wheel so that it will be easy to carry around.
-Student
-unique
-8
-It should be durable, with low maintenance cost. It should be easy to use.
-Student
-common
-9
-Yes, it should be user-based.
-Student
-unique
-10
-It should come with a rechargeable battery.
-Student
-common
+|7|It must have a sliding wheel so that it will be easy to carry around.|Student|unique
+|8|It should be durable, with low maintenance cost. It should be easy to use.|Student|common
+|9|Yes, it should be user-based.|Student|unique
+|10|It should come with a rechargeable battery.|Student|common
 
-Note
-Common and unique items will directly be added to the problem definition
-For contradictory items, discuss with your mentor regarding which one to select
+_*Note_
+_Common and unique items will directly be added to the problem definition_
+_For contradictory items, discuss with your mentor regarding which one to select_
