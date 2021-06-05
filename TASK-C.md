@@ -17,6 +17,3 @@ Write (Common, unique, Contradictory*)
 |9|Yes, it should be user-based.|Student|unique
 |10|It should come with a rechargeable battery.|Student|common
 
-_*Note_
-_Common and unique items will directly be added to the problem definition_
-_For contradictory items, discuss with your mentor regarding which one to select_
