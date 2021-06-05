@@ -31,7 +31,7 @@
 |10|
 
 
-# TASK D-Common Constrains for user 1 and user 2
+# TASK C-Common Constrains for user 1 and user 2
 |SL.NO|List of all constrains|User|Comments|
 |-----|----------------------|----|--------|
 |1|Not more than 4 kilograms.|Teacher|Unique
@@ -43,7 +43,7 @@
 
 
 
-# TASK E-Common Objectives from user 1 and user 2
+# TASK D-Common Objectives from user 1 and user 2
 |SL.NO|List of all Objectives|User|Comments|
 |-----|---------------------|----|--------|
 |1|It should be able to play the keyboard.|Teacher|unique|
@@ -59,7 +59,7 @@
 
 
 
-# Task F: Combine functions for user 01 and user 02.
+# Task E: Combine functions for user 01 and user 02.
 
 List all functions
 User group
