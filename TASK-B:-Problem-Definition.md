@@ -74,7 +74,7 @@ Write (Common, unique)
 _*Note_
 _Only common and unique items. Add both to the problem definition_
 
-Task F: Combined Problem definition for both users.
+# Task : Combined Problem definition for both users.
 
 _*Note_
 _Common and unique items will directly be added to the problem definition_
