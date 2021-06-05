@@ -1,4 +1,4 @@
-###Activity 3: Morphological Chart
+### Activity 3: Morphological Chart
 	
 |Subfunctions|Means 1|Means 2|Means 3|
 |------------|-------|-------|-------|		
