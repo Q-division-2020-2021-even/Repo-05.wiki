@@ -1,4 +1,4 @@
-Task F: Combine functions for user 01 and user 02.
+**Task F: Combine functions for user 01 and user 02.**
 
 List all functions
 User group
@@ -13,7 +13,7 @@ Write (Common, unique)
 |7|It should come with a rechargeable battery.|Student|common
 |8|It must have Bluetooth connectivity.|Student|common
 
-Task F: Combined Problem definition for both users.
+**Task F: Combined Problem definition for both users.**
 
 Design a Musical bot for students and teachers of the school for music lessons and extracurricular activities. The Bot should play the keyboard tunes.  made up of wood or plastic whose battery life should not be more than 90 minutes. It should be durable, low maintenance cost, and should be easy to use.
 				
