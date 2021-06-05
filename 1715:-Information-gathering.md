@@ -12,6 +12,4 @@ A School in Hubbali wishes to set up a musical instrument room .To build craze a
 |2|https://www.youtube.com/watch?v=LPc7RGaqM6M|Working: 1. Resistor: Adjust signals lines, to divide, voltages, terminate transmission lines among other uses. 2. Arduino : To read inputs and turn it into output(here, it is being used to read mechanical response and turn it into electric result). 3. Breadboard: To make electrical connections between components like resistors and capacitors. 4. Speaker : To produce sound analysing waveform frequency.|1.PAPER CLIP 2. A4 SIZE PAPER|1.Breadboard 2. Arduino 3. Resistor 4. Speaker|
 
 
-
-![]
-![]
+![](https://makeabilitylab.github.io/physcomp/arduino/assets/images/ArduinoUno_SimplePiano_WorkbenchPhoto1.png)
