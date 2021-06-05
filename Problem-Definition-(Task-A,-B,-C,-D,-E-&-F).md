@@ -21,14 +21,13 @@
 |-----|-----------------|---------------|-------------------------------------------------------------|
 |1|How many musical classes do you have in a week?|Approx 3-4 classes per week|C|
 |2|Which colour of musical bot do you prefer?|It should be Black|O|
-|3|Will you use the musical bot for outdoor or indoor use? |We will mostly use it for indoor purpose.|O|F|
-|4|
-|5|
-|6|
-|7|
-|8|
-|9|
-|10|
+|3|Will you use the musical bot for outdoor or indoor use? |We will mostly use it for indoor purpose.|O/F|
+|4|Will the bot be in one palace or moved around?|Moveable It must have a sliding wheel, so that it will be easy to carry around.|O/F|
+|5|How many tunes do you want the bot to play?|5-7 tunes|C|
+|6|Do you want musical bot to be automatic or user-based?|Yes, it should be User based|O|
+|7| Should it run on a power supply or battery?|It should come with a rechargeable battery|O/F|
+|8|What extra features do you want in that machine?|It must have bluetooth-connectivity|F|
+|9|would you like the speaker to have bass?|Yes, Bass should be there in speakers|F|
 
 
 # TASK C-Common Constrains for user 1 and user 2
