@@ -19,9 +19,9 @@
 # TASK B.2-QUESTIONS AND ANSWER FOR USER-1(STUDENTS)
 |SL.NO|Framing Questions|Writing Answers|Is the answer is Objective,Constraint or Function write O\F\C|
 |-----|-----------------|---------------|-------------------------------------------------------------|
-|1|
-|2|
-|3|
+|1|How many musical classes do you have in a week?|Approx 3-4 classes per week|C|
+|2|Which colour of musical bot do you prefer?|It should be Black|O|
+|3|Will you use the musical bot for outdoor or indoor use? |We will mostly use it for indoor purpose.|O|F|
 |4|
 |5|
 |6|
