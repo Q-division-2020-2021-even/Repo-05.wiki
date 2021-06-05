@@ -2,7 +2,9 @@
 ## FUNCTION TREE.
 |Selecting tune| Play the keyboard | Operations |  casing |
 |--------------|-------------------|------------|---------|
-|1. displaying tunes| move arm left-right| display tunes|space for holding batteries|
-|2. selecting tunes|
+|displaying tunes| move arm left-right| display tunes|space for holding batteries|
+|Accept tunes| press keys| Accept tunes| 
+||probe must go up-down| Adjust volume||
+|||wireless connection||
 
  
