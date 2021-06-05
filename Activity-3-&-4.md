@@ -1,4 +1,4 @@
-***Activity 3: Morphological Chart**
+###Activity 3: Morphological Chart
 	
 |Subfunctions|Means 1|Means 2|Means 3|
 |------------|-------|-------|-------|		
@@ -12,7 +12,7 @@
 |controlling the playing speed|Resistor|breadboard|jumper wires
 
 
-***Activity 4 Which means have you used in the concept?	**
+###  Activity 4 Which means have you used in the concept?
 					
 |Subfunctions|Concept 1 (Aman)|Concept 2 (Akash)|Concept 3 (Nitin)|Concept 4 (Prakash)|Is Unique? Select Yes or No|
 |------------|----------------|-----------------|-----------------|-------------------|---------------------------|
