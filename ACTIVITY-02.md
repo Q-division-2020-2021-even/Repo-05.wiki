@@ -1,5 +1,6 @@
 # ACTIVITY 02:
-## FUNCTION TREE.
+|                 FUNCTION TREE                           |
+|---------------------------------------------------------|
 |Selecting tune| Play the keyboard | Operations |  casing |
 |--------------|-------------------|------------|---------|
 |displaying tunes| move arm left-right| display tunes|space for holding batteries|
