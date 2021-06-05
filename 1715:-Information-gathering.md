@@ -14,3 +14,4 @@ A School in Hubbali wishes to set up a musical instrument room .To build craze a
 
 
 ![](https://content.instructables.com/ORIG/FYV/EWG1/JOSY4FZU/FYVEWG1JOSY4FZU.jpg?auto=webp&frame=1&width=416&height=1024&fit=bounds&md=4298dc437c3989cbc9bee122832c3160)
+![](https://makeabilitylab.github.io/physcomp/arduino/assets/images/ArduinoUno_SimplePiano_WorkbenchPhoto1.png)
