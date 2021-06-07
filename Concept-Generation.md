@@ -1,4 +1,5 @@
-# Identify the Function
+# Activity 01:
+## Identify the Function
 |Sl.No|Functions from User Perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
 |1|To play the keyboard.|LED Decorating Light|
@@ -11,3 +12,14 @@
 |8|   |Shut Down Button|  
 |9|   |Autoplay of particular tune|
 |10|  |Press keys|
+
+# ACTIVITY 02:
+## FUNCTION TREE                
+|Selecting tune| Play the keyboard | Operations |  casing |
+|--------------|-------------------|------------|---------|
+|displaying tunes| move arm left-right| display tunes|space for holding batteries|
+|Accept tunes| press keys| Accept tunes| 
+||probe must go up-down| Adjust volume||
+|||wireless connection||
+
+ 
