@@ -41,18 +41,18 @@
 |6|It needs to play 5-7 tunes|Teacher|unique|
 |7|The 8 basic notes C, D, E, F, G, A, B, and C are necessary.|Teacher|unique|
 |8|It should be able to play the instrument at least for 10 minutes.|Teacher|unique
+|9|It should be Black for easy cleaning purpose.|Student|unique|
 
 # TASK D-Common Objectives from user 1 and user 2
 |SL.NO|List of all Objectives|User|Comments|
 |-----|---------------------|----|--------|
 |1|It should be able to play the keyboard.|Teacher|unique|
 |2|It should look attractive as well as it should be safe to use.|Teacher|Common|
-|3|It should be Black for easy cleaning purpose.|Student|unique|
-|4|We will mostly use it for indoor purpose.|Student|unique|
-|5|It must have a sliding wheel so that it will be easy to carry around.|Student|unique|
-|6|Yes, it should be user-based.|Student|unique|
-|7|It should come with a rechargeable battery.|Student|Common|
-|8|Yes, it should be user-based. |Student|Unique|
+|3|We will mostly use it for indoor purpose.|Student|unique|
+|4|It must have a sliding wheel so that it will be easy to carry around.|Student|unique|
+|5|Yes, it should be user-based.|Student|unique|
+|6|It should come with a rechargeable battery.|Student|Common|
+
 
 
 
