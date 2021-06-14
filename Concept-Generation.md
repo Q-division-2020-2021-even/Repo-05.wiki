@@ -2,16 +2,16 @@
 ## Identify the Function
 |Sl.No|Functions from User Perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
-|1|To play the keyboard.|
-|2|Increase or decrease volume.|Connect to wireless|
-|3|Select one of the 4 tunes|Hold Batteries|
-|4|Control wirelessly.|Probe must go Up-Down|
-|5|Sliding Wheels|Move Arm Left-Right|
-|6|LED Decorating Light|Display tunes|
-|7|   |Accept tunes|
-|8|   |Shut Down Button|  
-|9|   |Autoplay of particular tune|
-|10|  |Press keys|
+|1|To play the keyboard.|Connect to wireless|
+|2|Increase or decrease volume.|Hold Batteries|
+|3|Select one of the 4 tunes|Probe must go Up-Down|
+|4|Control wirelessly.|Move Arm Left-Right|
+|5|Sliding Wheels|Display tunes|
+|6|LED Decorating Light.|Accept tunes|
+|7|   |Shut Down Button| 
+|8|   |Autoplay of particular tune| 
+|9|   |Press keys|
+ 
 
 # ACTIVITY 02:
 ## FUNCTION TREE                
