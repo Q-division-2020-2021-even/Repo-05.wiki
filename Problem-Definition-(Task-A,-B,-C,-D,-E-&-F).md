@@ -16,7 +16,7 @@
 |8|How should the overall design of the machine be?|It should look attractive as well as it should be safe to use.|O|
 |9|What will be the total cost of the machine?|A maximum of 4,000 rupees.|C|
 |10|What add-on features do you need on the keyboard?|The bot could be controlled wirelessly|F|
-# TASK B.2-QUESTIONS AND ANSWER FOR USER-1(STUDENTS)
+# TASK B.2-QUESTIONS AND ANSWER FOR USER-2(STUDENTS)
 |SL.NO|Framing Questions|Writing Answers|Is the answer is Objective, Constraint or Function write O\F\C|
 |-----|-----------------|---------------|-------------------------------------------------------------|
 |1|How many musical classes do you have in a week?|Approx 3-4 classes per week|C|
