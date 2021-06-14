@@ -17,15 +17,15 @@
 |9|What will be the total cost of the machine?|A maximum of 4,000 rupees.|C|
 |10|What add-on features do you need on the keyboard?|The bot could be controlled wirelessly|F|
 # TASK B.2-QUESTIONS AND ANSWER FOR USER-1(STUDENTS)
-|SL.NO|Framing Questions|Writing Answers|Is the answer is Objective,Constraint or Function write O\F\C|
+|SL.NO|Framing Questions|Writing Answers|Is the answer is Objective, Constraint or Function write O\F\C|
 |-----|-----------------|---------------|-------------------------------------------------------------|
 |1|How many musical classes do you have in a week?|Approx 3-4 classes per week|C|
-|2|Which colour of musical bot do you prefer?|It should be Black|O|
-|3|Will you use the musical bot for outdoor or indoor use? |We will mostly use it for indoor purpose.|O/F|
-|4|Will the bot be in one palace or moved around?|Moveable It must have a sliding wheel, so that it will be easy to carry around.|O/F|
+|2|Which colour of musical bot do you prefer?|It should be Black|C|
+|3|Will you use the musical bot for outdoor or indoor use? |We will mostly use it for indoor purpose.|O|
+|4|Will the bot be in one palace or moved around?|Moveable It must have a wheel, so that it will be easy to carry around.|O|
 |5|How many tunes do you want the bot to play?|5-7 tunes|C|
 |6|Do you want musical bot to be automatic or user-based?|Yes, it should be User based|O|
-|7| Should it run on a power supply or battery?|It should come with a rechargeable battery|O/F|
+|7| Should it run on a power supply or battery?|It should come with a rechargeable battery|O|
 |8|What extra features do you want in that machine?|It must have bluetooth-connectivity|F|
 |9|would you like the speaker to have bass?|Yes, Bass should be there in speakers|F|
 
