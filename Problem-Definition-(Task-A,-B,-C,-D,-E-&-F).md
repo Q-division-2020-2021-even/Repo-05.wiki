@@ -40,6 +40,7 @@
 |5|The battery life of the bot should be more than 90 minutes.|Teacher|common|
 |6|It needs to play 5-7 tunes|Teacher|unique|
 |7|The 8 basic notes C, D, E, F, G, A, B, and C are necessary.|Teacher|unique|
+|8|It should be able to play the instrument at least for 10 minutes.|Teacher|unique
 
 # TASK D-Common Objectives from user 1 and user 2
 |SL.NO|List of all Objectives|User|Comments|
@@ -63,10 +64,9 @@ Write (Common, unique)
 |S.NO|List all functions|User group|Write(common, unique)|
 |----|------------------|----------|---------------------|
 |1|The bot could be controlled wirelessly.|Teacher|common
-|2|It should be able to play the instrument at least for 10 minutes.|Teacher|unique
-|3|We will mostly use it for indoor purpose.|Student|unique
-|4|It should come with a rechargeable battery.|Student|common
-|5|It must have Bluetooth connectivity.|Student|common
+|2|We will mostly use it for indoor purpose.|Student|unique
+|3|It should come with a rechargeable battery.|Student|common
+|4|It must have Bluetooth connectivity.|Student|common
 
 # Task F: Combined Problem definition for both users.
 
