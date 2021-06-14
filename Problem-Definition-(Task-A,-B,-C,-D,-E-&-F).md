@@ -9,7 +9,7 @@
 |1|What type of instrument does the bot need to play?|It should be able to play the keyboard.|F|
 |2|What will be the approx weight of the bot? |Not more than 4 kilograms.|C|
 |3|What should be the dimension of the keyboard?|2ft * 2ft * 2ft.|C|
-|4|How many notes should the keyboard have?|The 8 basic notes C, D, E, F, G, A, B, and C are necessary.|F|
+|4|How many notes should the keyboard have?|The 8 basic notes C, D, E, F, G, A, B, and C are necessary.|C|
 |5|How many tunes should the bot be able to play?|It needs to play 4 to 5 tunes.|C|
 |6|How long should the bot be able to play the instrument?|It should be able to play the instrument at least for 10 minutes.|C|
 |7|What should be the battery life of the bot?|The battery life of the bot should be more than 90 minutes.|C|
