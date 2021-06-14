@@ -33,7 +33,7 @@
 # TASK C-Common Constrains for user 1 and user 2
 |SL.NO|List of all constrains|User|Comments|
 |-----|----------------------|----|--------|
-|1|Not more than 4 kilograms.|Teacher|Unique
+|1|Not more than 4 kilograms.|Teacher|Unique|
 |2|2ft * 2ft * 2ft.|Teacher|Common|
 |3|Approx 3-4 classes per week|Student|unique|
 |4|According to the space available, 2-3 musical bots can be accommodated.|Student|unique|
@@ -62,7 +62,6 @@ User group
 Write (Common, unique)
 |S.NO|List all functions|User group|Write(common, unique)|
 |----|------------------|----------|---------------------|
-
 |1|The bot could be controlled wirelessly.|Teacher|common
 |2|It should be able to play the instrument at least for 10 minutes.|Teacher|unique
 |3|We will mostly use it for indoor purpose.|Student|unique
