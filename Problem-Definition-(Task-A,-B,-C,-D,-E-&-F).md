@@ -35,11 +35,9 @@
 |-----|----------------------|----|--------|
 |1|Not more than 4 kilograms.|Teacher|Unique
 |2|2ft * 2ft * 2ft.|Teacher|Common|
-|3|Length= 6ft,Breadth=4ft,Height=4ft|Student|Common|
-|4|Approx 3-4 classes per week|Student|unique|
-|5|According to the space available, 2-3 musical bots can be accommodated.|Student|unique|
-|6|Yes, it should be user-based. |Student|Unique|
-
+|3|Approx 3-4 classes per week|Student|unique|
+|4|According to the space available, 2-3 musical bots can be accommodated.|Student|unique|
+|5|The battery life of the bot should be more than 90 minutes.|Teacher|common
 
 
 # TASK D-Common Objectives from user 1 and user 2
@@ -52,7 +50,7 @@
 |5|It must have a sliding wheel so that it will be easy to carry around.|Student|unique|
 |6|Yes, it should be user-based.|Student|unique|
 |7|It should come with a rechargeable battery.|Student|Common|
-
+|8|Yes, it should be user-based. |Student|Unique|
 
 
 
