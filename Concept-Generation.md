@@ -39,11 +39,11 @@
 					
 |Subfunctions|Concept 1 (Aman)|Concept 2 (Akash)|Concept 3 (Nitin)|Concept 4 (Prakash)|Is Unique? Select Yes or No|
 |------------|----------------|-----------------|-----------------|-------------------|---------------------------|
-|Move arm left-right|diode|Servo Motor|DC Motor	|	
-|Press keys|push buttons|polymer sticks|Cardboard			
-|Probe must go up-down|stepper motor|DC Motor|Servo Motor			
-|Display tunes|white oled screen|LCD Screen|Smartphone			
-|Accept tunes|Arduino Uno|Arduino mega 2500|Arduino Mega			
-|Wireless connection|Mobile hotspot|wifi-lan|Bluetooth			
-|Sense the keys|Photoelctric sensor|infrared sensor|proximity sensor 			
-|controlling the playing speed|Resistor|breadboard|jumper wires			
+|Move arm left-right|diode|Servo Motor|DC Motor	|DC Motor	
+|Press keys|push buttons|polymer sticks|Cardboard|Cardboard			
+|Probe must go up-down|stepper motor|DC Motor|Servo Motor|DC motor			
+|Display tunes|white oled screen|LCD Screen|Smartphone|Old Smartphone	
+|Accept tunes|Arduino Uno|Arduino mega 2500|Arduino Mega|Arduino Uno			
+|Wireless connection|Mobile hotspot|wifi-lan|Bluetooth|Bluetooth		
+|Sense the keys|Photoelctric sensor|infrared sensor|proximity sensor|Not Applicable			
+|controlling the playing speed|Resistor|breadboard|jumper wires|Breadboard	
