@@ -5,7 +5,7 @@ A School in Hubbali wishes to set up a musical instrument room .To build craze a
 
 ### Musical Instument- Keyboard.
 
-### TASK 1: Results table for Individual work for Akash Kumar-:
+### TASK 1: Results table for Individual work for Prakash Kumar-:
 |S.NO|Link address|List the products features, what all it does(DO NOT PASTE. Write in own words)|Mechanical components|Electronic components|
 |----|------------|------------------------------------------------------------------------------|---------------------|---------------------|
 |1|https://www.youtube.com/watch?v=VZvbZ5HZEQU|Working:<br/>1)Cardboard: For the outer design of robot that will hold the other parts. <br/>2)12 V Battery: to supply power into the machine. <br/>3)Remote: A remote of a spare old toy car to control the motion and functions of the musical bot. <br/>4)Wheels: for the motion of machine.<br/> 5)Speakers: to get fruitful sound.<br/>  6)Switch: to control flow of electric current.<br/> 7)DC Motor: carries the motion of wheels.|1)Cardboard<br/> 2)Wheels <br/>3)Glue gun<br/> 4)Toolbox|1)100 RPM DC motor <br/>2)Remote<br/> 3)Keyboard <br/>4)Battery <br/>5)Switch|
