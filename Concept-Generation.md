@@ -40,6 +40,6 @@
 |Probe must go up-down|stepper motor|DC Motor|Servo Motor|DC motor			
 |Display tunes|white oled screen|LCD Screen|Smartphone|Old Smartphone	
 |Accept tunes|Arduino Uno|Arduino mega 2500|Arduino Mega|Arduino Uno			
-|Wireless connection|Mobile hotspot|wifi-lan|Bluetooth|Bluetooth		
-|Sense the keys|Photoelctric sensor|infrared sensor|proximity sensor|Not Applicable			
-|controlling the playing speed|Resistor|breadboard|jumper wires|Breadboard	
+|Wireless connection|Mobile hotspot|not applicable|Bluetooth|Bluetooth		
+|Sense the keys|Photoelctric sensor|infared sensor|proximity sensor|Not Applicable			
+|controlling the playing speed|Resistor|not applicable|jumper wires|Breadboard	
