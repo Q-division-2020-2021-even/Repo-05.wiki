@@ -23,16 +23,12 @@
 
  # Activity 3: Morphological Chart
 	
-|Subfunctions|Means 1|Means 2|Means 3|
-|------------|-------|-------|-------|		
-|Move arm left-right|diode|DC Motor|Stepper  motor
-|Press keys|Push buttons|Polymer|Sticks|Cardboard
-|The probe must go up-down|Servo motors|DC Motor|Stepper  motor
-|Display tunes|White OLED Screen|LCD Screen|Smartphone
-|Accept tunes|Arduino Uno|Arduino Mega|Arduino Mega
-|Wireless connection|Bluetooth|Mobile Hotspot|WiFi-LAN
-|Sense the keys|proximity sensor|infrared sensor|photoelectric sensor
-|controlling the playing speed|Resistor|breadboard|jumper wires
+
+
+
+
+
+
 
 
 #  Activity 4 Which means have you used in the concept?
