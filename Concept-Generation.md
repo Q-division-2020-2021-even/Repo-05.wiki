@@ -43,3 +43,7 @@
 |Wireless connection|Mobile hotspot|not applicable|Bluetooth|Bluetooth		
 |Sense the keys|Photoelctric sensor|infared sensor|proximity sensor|Not Applicable			
 |controlling the playing speed|Resistor|not applicable|jumper wires|Breadboard	
+
+
+
+#  Concept 1
