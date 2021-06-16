@@ -23,6 +23,7 @@
 
  # Activity 3: Morphological Chart
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2014.41.35.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2014.41.54.png)
 
 	
 
