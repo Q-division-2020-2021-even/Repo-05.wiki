@@ -6,13 +6,17 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/5.jpg)
 
 # Flowchart Subsystems
+## ARM MOTION FLOWCHART
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/ARM%20MOTION%20FLOW.PNG)
 
+## FINGER MOTION FLOWCHART
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/FINGER%20MOTION%20FLOW.PNG)
 
 
 # Circuit Diagram Subsystems
-## ARM CIRCUIT
+## ARM MOTION CIRCUIT
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/arm%20circuit.png)
-## SLIDER CIRCUIT
+## FINGER MOTION CIRCUIT
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/slider%20cicrvuit.png)
 
 
