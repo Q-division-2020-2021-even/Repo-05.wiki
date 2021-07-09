@@ -17,7 +17,7 @@
 
 
 # Bill Of Material Subsystems
-##ARM MOTION
+## ARM MOTION
 |S.NO|Object|Material|Dimension|Quantity|
 |----|------------|--------------|------------------------------------|---------------------|
 |1|SERVO MOTOR 1|-|23 x 11.5 x 24 MM|1|
