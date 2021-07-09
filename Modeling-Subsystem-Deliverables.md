@@ -22,7 +22,7 @@
 |1|SERVO MOTOR 1|-|23 x 11.5 x 24 MM|1|
 |2|ARM ROD 1|ALUMINIUM|4 x 3.5 x 0.4 (cmxcmxcm)|1|
 |3|ARM ROD 2|ALUMINIUM|4 x 3.5 x 0.4 (cmxcmxcm)|1|
-|4|NUT BOLT|ALUMINIUM|4 x 3.5 x 0.4 (cmxcmxcm)|1|
+|4|NUT BOLT|ALUMINIUM|-|1|
 
 
 ## FINGER MOTION
