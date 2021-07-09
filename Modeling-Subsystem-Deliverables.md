@@ -1,15 +1,14 @@
 # 3D Model Subsytems
-
-## FINGER
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/1.jpg)
-## ARM
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/2.jpg)
-## ARM HOLDER
+## HOLDING UNIT
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/3.jpg)
-## FINGER AND SERVO MOTOR HOLDER
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/4.jpg)
-## SLIDER
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/5.jpg)
+
+## WORKING UNIT
+### FINGER
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/1.jpg)
+### ARM
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/2.jpg)
 
 # Flowchart Subsystems
 ## ARM MOTION FLOWCHART
