@@ -1,0 +1,7 @@
+# FUNCTION CLUSTERING
+
+|TUNE PLAYING|HOLDING THE MACHINE|FEATURES TO BE ADDED|
+|----|------------|--------------|
+|To play tunes|ROD|NYLON|
+|User friendly|PLATFORM|NYLON|
+||STAND|NYLON|
