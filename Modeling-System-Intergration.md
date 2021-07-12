@@ -1,8 +1,8 @@
-# 3D Model Subsytems
+# 3D Model 
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/main%203d.png)
 
 
-# Flowchart Subsystems
+# Flowchart 
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/MAIN%20FLOW%20CHART.PNG)
 
 
@@ -10,12 +10,12 @@
 
 
 
-# Circuit Diagram Subsystems
+# Circuit Diagram 
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/final%20circuit.png)
 
 
 
-# Bill Of Material Subsystems
+# Bill Of Material 
 |S.NO|Object|Material|Dimension|Quantity|
 |----|------------|--------------|------------------------------------|---------------------|
 |1|ROD|NYLON|DIAMETER = 1cm,LENGTH=30cm|2|
