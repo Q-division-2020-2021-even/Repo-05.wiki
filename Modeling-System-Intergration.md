@@ -14,7 +14,7 @@
 
 
 
-# Bill Of Material 
+# Bill Of Material
 |S.NO|Object|Material|Dimension|Quantity|
 |----|------------|--------------|------------------------------------|---------------------|
 |1|ROD|NYLON|DIAMETER = 1cm,LENGTH=30cm|2|
