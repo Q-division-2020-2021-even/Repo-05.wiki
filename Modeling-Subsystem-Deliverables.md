@@ -19,10 +19,11 @@
 
 # Circuit Diagram Subsystems
 ## ARM MOTION CIRCUIT
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/arm%20circuit.png)
-## FINGER MOTION CIRCUIT
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/slider%20cicrvuit.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/armnewcircuit.png)
 
+
+## FINGER MOTION CIRCUIT
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/fingernewcircuit.png)
 
 # Bill Of Material Subsystems
 ## ARM MOTION
