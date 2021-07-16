@@ -33,8 +33,8 @@
 
 #  Activity 4 Which means have you used in the concept?
 					
-|Subfunctions|Concept 1 (Aman)|Concept 2 (Akash)|Concept 3 (Nitin)|Concept 4 (Prakash)|Is Unique? Select Yes or No|
-|------------|----------------|-----------------|-----------------|-------------------|---------------------------|
+|Subfunctions|Concept 1 (Aman)|Concept 2 (Akash)|Concept 3 (Nitin)|Concept 4 (Prakash)|
+|------------|----------------|-----------------|-----------------|-------------------|
 |Move arm left-right|diode|Servo Motor|DC Motor	|DC Motor	
 |Press keys|push buttons|polymer sticks|Cardboard|Cardboard			
 |Probe must go up-down|stepper motor|DC Motor|Servo Motor|DC motor			
