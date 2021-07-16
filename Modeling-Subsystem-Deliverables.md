@@ -23,8 +23,7 @@
 
 
 ## FINGER MOTION CIRCUIT
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/fingernewcircuit.png)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/fingercir.png)
 # Bill Of Material Subsystems
 ## ARM MOTION
 |S.NO|Object|Material|Dimension|Quantity|
