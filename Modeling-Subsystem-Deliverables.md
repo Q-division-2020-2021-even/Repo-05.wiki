@@ -15,8 +15,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/ARM%20MOTION%20FLOW.PNG)
 
 ## FINGER MOTION FLOWCHART
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/FINGER%20MOTION%20FLOW.PNG)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Fingerflow.jpg)
 
 # Circuit Diagram Subsystems
 ## ARM MOTION CIRCUIT
