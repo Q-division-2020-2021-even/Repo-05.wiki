@@ -1,3 +1,11 @@
+# Engineering Exploration
+## Musical bot
+### Need Statement:-
+A School in Hubbali wishes to set up a musical instrument room .To build craze among kids ,the school is looking for some robots that can play musical instrument and entertain the kids
+
+### Musical Instument- Keyboard.
+
+### TASK 1: Results table for Individual work for Nitin kumar-:
 |S.NO|Link address|List the product's features, what all it does(DO NOT PASTE. Write in own words)|Mechanical components|Electronic components|
 |----|------------|------------------------------------------------------------------------------|---------------------|---------------------|
 |1|https://youtu.be/niiFx9eiCZk|1. Arduino: To generate tones using PWM (Pulse Width Modulation) signals. 2. Servo: used for the movement of the finger and for slider. 3. Solenoids: for pressing the key and playing the tune. | Solenoid, Wooden Cardboard and Polymer Sticks | Arduino,  USB A-B Cable, Breadboard, Jumper Cables, Resistors, Servo Motor and DC Motor
