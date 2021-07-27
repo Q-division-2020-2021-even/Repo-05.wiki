@@ -1,5 +1,5 @@
 # 3D Model 
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/main%203d.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/3D%20INteGRATeD.png)
 
 
 # Flowchart 
@@ -10,7 +10,7 @@
 
 
 # Circuit Diagram 
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/fingernewcircuit.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/CIRcuit%20INtegrated.png)
 
 
 # Bill Of Material
