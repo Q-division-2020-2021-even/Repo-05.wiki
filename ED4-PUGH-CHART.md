@@ -12,11 +12,11 @@
 # TASK 2: Write PUGH chart for the alternative designs.
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety| | | | | |
-|Ease ofuse| | | | | |
-|Portability| | | | | |
-|Use of standard parts| | | | | |
-|Cost| | | | | | 
+|Safety|7|Datum| | | |
+|Ease ofuse|6|Datum| | | |
+|Portability|5|Datum| | | |
+|Use of standard parts|4|Datum| | | |
+|Cost|6|Datum| | | | 
 |Score (+)| | | | | |
 |Score (-)| | | | | |
 |Total| | | | | |
