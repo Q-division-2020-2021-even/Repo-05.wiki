@@ -2,11 +2,11 @@
 # TASK 1: Assign weights to the objectives.
 |Safety|Weights|
 |------|-------|
-|Safety| |
-|Ease ofuse| |
-|Portability| |
-|Use of standard parts| |
-|Cost| |
+|Safety|7|
+|Ease ofuse|6|
+|Portability|5|
+|Use of standard parts|4|
+|Cost|6|
 
 
 # TASK 2: Write PUGH chart for the alternative designs.
