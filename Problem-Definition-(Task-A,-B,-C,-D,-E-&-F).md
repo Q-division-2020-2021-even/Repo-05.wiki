@@ -72,7 +72,7 @@ Write (Common, unique)
 
 Design a Musical bot for students and teachers of the school for music lessons and extracurricular activities. The Bot should play the keyboard tunes.  made up of wood or plastic whose battery life should not be more than 90 minutes. It should be durable, low maintenance cost, and should be easy to use.
 				
-The maximum budget for this musical bot is Rs.4000/-. It should have the dimension of approximate length=2ft, breadth=2ft, height=2ft. It should not weigh more than 4kg. It is used for weekly classes.
+The maximum budget for this musical bot is Rs.4000/-. It should have the dimension of approximate length=2ft, breadth=2ft, height=0.33ft. It should not weigh more than 4kg. It is used for weekly classes.
 
 It should be able to play 8 basic notes C, D, E, F, G, A, B and C. It needs to play 4-5 tunes. The bot could be controlled by Bluetooth and mobile application. It must be user-based. It should come with a rechargeable battery.We will mostly use it for indoor purpose.
 
