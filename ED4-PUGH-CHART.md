@@ -13,13 +13,13 @@
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
 |Safety|7|Datum|-|-|+|
-|Ease of use|6|Datum|--|0|-|
+|Ease of use|6|Datum|-|0|-|
 |Portability|5|Datum|0|0|+|
 |Use of standard parts|4|Datum|-|0|0|
 |Cost|6|Datum|-|+|--| 
 |Score (+)| |0|0|6|12|
-|Score (-)| |0|29|7|18|
-|Total| |0|-29|-1|-6|
+|Score (-)| |0|23|7|18|
+|Total| |0|-23|-1|-6|
 
 # TASK 3: Justification for the scores given.
 |Design No.|Objective|Score Allocated|Justification for the score.|
