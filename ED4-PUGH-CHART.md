@@ -41,7 +41,7 @@
 | |Cost|6|Components are cheap and  can be easily purchased. |
 |4|Safety|7| It's Box design make it safer to use. |
 | |Ease of use|-6|Complex circuits. |
-| |Portability|5|box design make easy to carry. |
+| |Portability|5|Box design make easy to carry. |
 | |Use of standard parts|0|Same as Datum|
 | |Cost|-12|Extra body cover parts are used.|
 
