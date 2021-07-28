@@ -28,6 +28,7 @@
 * [TASK 1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-1-assign-weights-to-the-objectives)
 * [TASK 2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-2-write-pugh-chart-for-the-alternative-designs)
 * [TASK 3](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-3-justification-for-the-scores-given)
+* [SELECTED DESIGN](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2015.09.17.png)
 
 ****PRODUCT ARCHITECTURE****
 * [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
