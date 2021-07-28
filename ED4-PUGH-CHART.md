@@ -30,18 +30,18 @@
 | |Use of standard parts|Datum|-|
 | |Cost|Datum|-|
 |2|Safety|-7|Heavy metal finger might damage the keys.|
-| |Ease of use|-6| |
+| |Ease of use|-6|Complex design not user friendly. |
 | |Portability|0|Same as Datum|
-| |Use of standard parts|-4| |
-| |Cost|-6| |
+| |Use of standard parts|-4| Not easily available in market.|
+| |Cost|-6| Expensive part make it costly.|
 |3|Safety|0|Same as Datum|
 | |Ease of use|0|Same as Datum|
-| |Portability|-5||
+| |Portability|-5|It occupies more space .|
 | |Use of standard parts|0|Same as Datum|
-| |Cost|6| |
-|4|Safety|7| |
-| |Ease of use|-6| |
-| |Portability|5| |
+| |Cost|6|Components are cheap and  can be easily purchased. |
+|4|Safety|7| It's Box design make it safer to use. |
+| |Ease of use|-6|Complex circuits. |
+| |Portability|5|box design make easy to carry. |
 | |Use of standard parts|0|Same as Datum|
 | |Cost|-12|Extra body cover parts are used.|
 
