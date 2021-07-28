@@ -35,13 +35,13 @@
 | |Use of standard parts|-4| |
 | |Cost|-6| |
 |3|Safety|-7| |
-| |Ease ofuse|0| |
-| |Portability|0| |
-| |Use of standard parts|0| |
+| |Ease ofuse|0|Same as Datum|
+| |Portability|0|Same as Datum|
+| |Use of standard parts|0|Same as Datum|
 | |Cost|6| |
 |4|Safety|7| |
 | |Ease ofuse|-6| |
 | |Portability|5| |
-| |Use of standard parts|0| |
+| |Use of standard parts|0|Same as Datum|
 | |Cost|-12| |
 
