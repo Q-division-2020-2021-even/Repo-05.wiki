@@ -29,7 +29,7 @@
 | |Portability|Datum|-|
 | |Use of standard parts|Datum|-|
 | |Cost|Datum|-|
-|2|Safety|-7| |
+|2|Safety|-7|Heavy metal finger might damage the keys.|
 | |Ease ofuse|-6| |
 | |Portability|0|Same as Datum|
 | |Use of standard parts|-4| |
@@ -43,7 +43,7 @@
 | |Ease ofuse|-6| |
 | |Portability|5| |
 | |Use of standard parts|0|Same as Datum|
-| |Cost|-12| |
+| |Cost|-12|Extra body parts are used.|
 
 
 # Selected Concept Design
