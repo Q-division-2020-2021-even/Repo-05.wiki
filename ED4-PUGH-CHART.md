@@ -16,9 +16,9 @@
 |Ease of use|6|Datum|--|0|-|
 |Portability|5|Datum|0|0|+|
 |Use of standard parts|4|Datum|-|0|0|
-|Cost|6|Datum|--|+|--| 
-|Score (+)| | | | | |
-|Score (-)| | | | | |
+|Cost|6|Datum|-|+|--| 
+|Score (+)| | |0| | |
+|Score (-)| | |29| | |
 |Total| | | | | |
 
 # TASK 3: Justification for the scores given.
