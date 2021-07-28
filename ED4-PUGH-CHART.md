@@ -24,11 +24,11 @@
 # TASK 3: Justification for the scores given.
 |Design No.|Objective|Score Allocated|Justification for the score.|
 |----------|---------|---------------|----------------------------|
-|1|Safety|7| |
-| |Ease ofuse|6| |
-| |Portability|5| |
-| |Use of standard parts|4| |
-| |Cost|6| |
+|1|Safety|Datum|-|
+| |Ease ofuse|Datum|-|
+| |Portability|Datum|-|
+| |Use of standard parts|Datum|-|
+| |Cost|Datum|-|
 |2|Safety|7| |
 | |Ease ofuse|6| |
 | |Portability|5| |
