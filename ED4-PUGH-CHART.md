@@ -25,22 +25,22 @@
 |Design No.|Objective|Score Allocated|Justification for the score.|
 |----------|---------|---------------|----------------------------|
 |1|Safety|Datum|-|
-| |Ease ofuse|Datum|-|
+| |Ease of use|Datum|-|
 | |Portability|Datum|-|
 | |Use of standard parts|Datum|-|
 | |Cost|Datum|-|
 |2|Safety|-7|Heavy metal finger might damage the keys.|
-| |Ease ofuse|-6| |
+| |Ease of use|-6| |
 | |Portability|0|Same as Datum|
 | |Use of standard parts|-4| |
 | |Cost|-6| |
 |3|Safety|0|Same as Datum|
-| |Ease ofuse|0|Same as Datum|
+| |Ease of use|0|Same as Datum|
 | |Portability|-5||
 | |Use of standard parts|0|Same as Datum|
 | |Cost|6| |
 |4|Safety|7| |
-| |Ease ofuse|-6| |
+| |Ease of use|-6| |
 | |Portability|5| |
 | |Use of standard parts|0|Same as Datum|
 | |Cost|-12|Extra body cover parts are used.|
