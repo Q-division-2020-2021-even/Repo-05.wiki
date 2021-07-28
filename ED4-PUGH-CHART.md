@@ -12,13 +12,13 @@
 # TASK 2: Write PUGH chart for the alternative designs.
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety|7|Datum|-|0|+|
+|Safety|7|Datum|-|-|+|
 |Ease of use|6|Datum|--|0|-|
 |Portability|5|Datum|0|0|+|
 |Use of standard parts|4|Datum|-|0|0|
 |Cost|6|Datum|-|+|--| 
-|Score (+)| | |0| | |
-|Score (-)| | |29| | |
+|Score (+)| | |0|6| |
+|Score (-)| | |29|7| |
 |Total| | | | | |
 
 # TASK 3: Justification for the scores given.
