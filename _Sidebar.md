@@ -52,3 +52,4 @@
 * [BATTERY SIZING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Motor-sizing-and-battery-sizing#battery-sizing)
 
 ****ATTACHMENTS OF ALL THE 3D PART MODEL****
+* [3d model parts file](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/3D-model-parts-file/_edit)
