@@ -25,8 +25,23 @@
 |Design No.|Objective|Score Allocated|Justification for the score.|
 |----------|---------|---------------|----------------------------|
 |1|Safety|7| |
-|1|Ease ofuse|6| |
-|1|Portability|5| |
-|1|Use of standard parts|4| |
-|1|Cost|6| |
+| |Ease ofuse|6| |
+| |Portability|5| |
+| |Use of standard parts|4| |
+| |Cost|6| |
+|2|Safety|7| |
+| |Ease ofuse|6| |
+| |Portability|5| |
+| |Use of standard parts|4| |
+| |Cost|6| |
+|3|Safety|7| |
+| |Ease ofuse|6| |
+| |Portability|5| |
+| |Use of standard parts|4| |
+| |Cost|6| |
+|4|Safety|7| |
+| |Ease ofuse|6| |
+| |Portability|5| |
+| |Use of standard parts|4| |
+| |Cost|6| |
 
