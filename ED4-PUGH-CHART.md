@@ -43,7 +43,7 @@
 | |Ease ofuse|-6| |
 | |Portability|5| |
 | |Use of standard parts|0|Same as Datum|
-| |Cost|-12|Extra body parts are used.|
+| |Cost|-12|Extra body cover parts are used.|
 
 
 # Selected Concept Design
