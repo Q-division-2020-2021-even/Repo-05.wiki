@@ -19,7 +19,7 @@
 |Cost|6|Datum|-|+|--| 
 |Score (+)| | |0|6|12|
 |Score (-)| | |29|7|18|
-|Total| | | | | |
+|Total| | |-29|-1|-6|
 
 # TASK 3: Justification for the scores given.
 |Design No.|Objective|Score Allocated|Justification for the score.|
