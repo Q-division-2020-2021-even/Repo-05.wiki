@@ -17,8 +17,8 @@
 |Portability|5|Datum|0|0|+|
 |Use of standard parts|4|Datum|-|0|0|
 |Cost|6|Datum|-|+|--| 
-|Score (+)| | |0|6| |
-|Score (-)| | |29|7| |
+|Score (+)| | |0|6|12|
+|Score (-)| | |29|7|18|
 |Total| | | | | |
 
 # TASK 3: Justification for the scores given.
