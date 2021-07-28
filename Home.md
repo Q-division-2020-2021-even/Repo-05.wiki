@@ -1,5 +1,5 @@
 
-# Student information
+# Student Information
 |S.No|Name|Roll No.|USN|E-mail|
 |----|----|------|---|---------|
 |1|Akash Kumar|1707|01fe20bcs300|01fe20bcs300@kletech.ac.in|
