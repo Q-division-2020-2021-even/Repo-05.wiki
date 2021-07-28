@@ -14,8 +14,13 @@
  
 
 # ACTIVITY 02:
-## FUNCTION TREE       
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2014.50.59.png)         
+## FUNCTION TREE      
+|Selecting Tune|Play the keyboard| Operations | Casing |
+|-----|-------------------------------|-----------------------------------|--------------------|
+|Display tunes|Move arm left-right|Display tunes|Coated Surface|
+|Accept tunes|Press Keys|Turn on/off machine|Wooden Base|
+||Probe must go up-down|Adjust Volume||
+|||Wireless connection|| 
 
 
  # Activity 3: Morphological Chart
