@@ -34,9 +34,9 @@
 | |Portability|0|Same as Datum|
 | |Use of standard parts|-4| |
 | |Cost|-6| |
-|3|Safety|-7| |
+|3|Safety|0|Same as Datum|
 | |Ease ofuse|0|Same as Datum|
-| |Portability|0|Same as Datum|
+| |Portability|-5||
 | |Use of standard parts|0|Same as Datum|
 | |Cost|6| |
 |4|Safety|7| |
