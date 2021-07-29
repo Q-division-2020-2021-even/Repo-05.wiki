@@ -1,5 +1,10 @@
 # 3D Model 
+## FRONT VIEW
 ![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/3D%20INteGRATeD.png)
+## BACK VIEW
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/back%20view.png)
+## SIDE VIEW
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/side%20view.png)
 
 
 # Flowchart 
