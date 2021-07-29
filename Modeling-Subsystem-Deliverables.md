@@ -12,11 +12,10 @@
 
 # Flowchart Subsystems
 ## ARM MOTION FLOWCHART
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/arms.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/ARMFLOW.png)
 
 ## FINGER MOTION FLOWCHART
-![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/sliderflow.png)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/SLIDERFLOW.png)
 
 # Circuit Diagram Subsystems
 ## ARM MOTION CIRCUIT
