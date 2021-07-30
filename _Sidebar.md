@@ -8,7 +8,7 @@
 * [1708](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1708:-Information-Gathering#engineering-exploration)
 * [1715](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1715:-Information-gathering#engineering-exploration)
 
-****1. PROBLEM DEFINATION****
+****1.a) PROBLEM DEFINATION****
 * [TASK A](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-a-identifying-the-users)
 * [TASK B.1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b1-questions-and-answer-for-user-1teachers)
 * [TASK B.2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b2-questions-and-answer-for-user-2students)
@@ -16,6 +16,11 @@
 * [TASK D](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-d-common-objectives-from-user-1-and-user-2)
 * [TASK E](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-e-combine-functions-for-user-01-and-user-02)
 * [TASK F](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-f-combined-problem-definition-for-both-users)
+
+****b) PRODUCT ARCHITECTURE****
+* [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
+* [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
+* [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
 ****CONCEPT GENERATION****
 * [IDENTIFY FUNCTION](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#identify-the-function)
@@ -30,10 +35,6 @@
 * [TASK 3](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-3-justification-for-the-scores-given)
 * [SELECTED DESIGN](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2015.09.17.png)
 
-****PRODUCT ARCHITECTURE****
-* [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
-* [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
-* [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
 ****MODELING SUB-SYSTEM DELIVERABLES****
 * [SUB-SYSTEM WISE 3D MODELING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#3d-model-subsytems)
