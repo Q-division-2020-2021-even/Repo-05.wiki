@@ -51,15 +51,17 @@
 * [SUB-SYSTEM WISE CIRCUIT](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#circuit-diagram-subsystems)
 * [ENTIRE SYSTEM CIRCUIT](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#circuit-diagram)
 
-
-
-****MODELING SUB-SYSTEM DELIVERABLES****
+***c) Flowchart of each subsystem and  entire system***
 * [SUB-SYSTEM WISE FLOW CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#flowchart-subsystems)
-* [SUB-SYSTEM WISE BOM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#bill-of-material-subsystems)
+* [ENTIRE SYSTEM FLOW CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#flowchart)
 
-****MODELING SUB-SYSTEM INTEGRATION****
-* [FLOW CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#flowchart)
-* [BILL OF MATERIAL](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#bill-of-material)
+
+***d) BOM of each subsystem and  entire system***
+* [SUB-SYSTEM WISE BOM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#bill-of-material-subsystems)
+* [ENTIRE SYSTEM BILL OF MATERIAL](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#bill-of-material)
+
+
+
 
 ****MOTOR SIZING AND BATTERY SIZING****
 * [MOTOR SIZING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Motor-sizing-and-battery-sizing#motor-sizing)
