@@ -19,26 +19,26 @@
 
 ****3.<ins>CONCEPT GENERATION AND PRODUCT ARCHITECTURE</ins>****
 
-***CONCEPT GENERATION***
+***Concept Generation***
 * [IDENTIFY FUNCTION](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#identify-the-function)
 * [FUNCTION TREE](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#function-tree)
 * [MORPHOLOGICAL CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#activity-3-morphological-chart)
 * [4 CONCEPTS](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#activity-4-which-means-have-you-used-in-the-concept)
 
-***PRODUCT ARCHITECTURE***
+***Product Architecture***
 * [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
 * [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
 * [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
 ****4.<ins>CONCEPT EVALUATION AND SELECTED CONCEPT</ins>****
 
-***CONCEPT EVALUATION***
+***Concept Evaluation***
 * [PUGH CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#pugh-chart)
 * [TASK 1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-1-assign-weights-to-the-objectives)
 * [TASK 2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-2-write-pugh-chart-for-the-alternative-designs)
 * [TASK 3](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-3-justification-for-the-scores-given)
 
-***CONCEPT SELECTION***
+***Concept Selection***
 * [SELECTED DESIGN](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2015.09.17.png)
 
 ****5.<ins>VIRTUAL IMPLEMENTATION</ins>****
