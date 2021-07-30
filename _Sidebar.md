@@ -2,7 +2,7 @@
 
 ****[TEAM INFO](https://github.com/Q-division-2020-2021-even/Repo-05/wiki#student-information)****
 
-****PERTINENT INFORMATION GATHERING****
+****0. GATHERING PERTINENT INFORMATION****
 * [1702](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1702:-Information-Gathering#engineering-exploration)
 * [1707](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1707:-Information-Gathering#engineering-exploration)
 * [1708](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1708:-Information-Gathering#engineering-exploration)
