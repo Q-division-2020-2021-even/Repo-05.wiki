@@ -44,19 +44,21 @@
 ****5.<ins>VIRTUAL IMPLEMENTATION</ins>****
 
 ***a) Image of 3D modeling of each subsystem and entire system***
-* [SUB-SYSTEM WISE 3D MODELING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#3d-model-subsytems)
+* [SUB-SYSTEM WISE 3D MODEL](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#3d-model-subsytems)
 * [3D MODEL](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#3d-model)
+
+***b) Circuit diagram of each subsystem and entire system***
+* [SUB-SYSTEM WISE CIRCUIT](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#circuit-diagram-subsystems)
+* [ENTIRE SYSTEM CIRCUIT](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#circuit-diagram)
 
 
 
 ****MODELING SUB-SYSTEM DELIVERABLES****
 * [SUB-SYSTEM WISE FLOW CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#flowchart-subsystems)
-* [SUB-SYSTEM WISE CIRCUIT](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#circuit-diagram-subsystems)
 * [SUB-SYSTEM WISE BOM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#bill-of-material-subsystems)
 
 ****MODELING SUB-SYSTEM INTEGRATION****
 * [FLOW CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#flowchart)
-* [CIRCUIT DIAGRAM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#circuit-diagram)
 * [BILL OF MATERIAL](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#bill-of-material)
 
 ****MOTOR SIZING AND BATTERY SIZING****
