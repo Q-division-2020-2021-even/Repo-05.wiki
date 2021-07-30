@@ -8,7 +8,9 @@
 * [1708](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1708:-Information-Gathering#engineering-exploration)
 * [1715](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1715:-Information-gathering#engineering-exploration)
 
-****1.a) PROBLEM DEFINATION****
+****1.PROBLEM DEFINATION AND PRODUCT ARCHITECTURE****
+
+***PROBLEM DEFINATION***
 * [TASK A](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-a-identifying-the-users)
 * [TASK B.1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b1-questions-and-answer-for-user-1teachers)
 * [TASK B.2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b2-questions-and-answer-for-user-2students)
@@ -17,7 +19,7 @@
 * [TASK E](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-e-combine-functions-for-user-01-and-user-02)
 * [TASK F](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-f-combined-problem-definition-for-both-users)
 
-****b) PRODUCT ARCHITECTURE****
+***PRODUCT ARCHITECTURE***
 * [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
 * [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
 * [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
