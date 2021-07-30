@@ -1,8 +1,8 @@
-# WELCOME!!
-##  COURSE OUTCOME: <ins>Musical Bot</ins>
-### UNDER THE GUIDANCE OF : <ins>PREETHI BALIGAR</ins>
+# WELCOME !!
+##  <ins>COURSE OUTCOME</ins> ->>> Musical Bot
+## <ins>UNDER THE GUIDANCE OF </ins> ->>> Preethi Baligar
 
-### <ins>STUDENTS INFORMATION</ins>
+## <ins>STUDENTS INFORMATION</ins>
 |S.No|Name|Roll No.|USN|E-mail|
 |----|----|------|---|---------|
 |1|Prakash Kumar Singh|1708|01fe20bcs302|01fe20bcs302@kletech.ac.in|
