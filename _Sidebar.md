@@ -2,13 +2,13 @@
 
 ****[TEAM INFO](https://github.com/Q-division-2020-2021-even/Repo-05/wiki#student-information)****
 
-****<ins>0. GATHERING PERTINENT INFORMATION</ins>****
+****<ins>1. GATHERING PERTINENT INFORMATION</ins>****
 * [1702](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1702:-Information-Gathering#engineering-exploration)
 * [1707](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1707:-Information-Gathering#engineering-exploration)
 * [1708](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1708:-Information-Gathering#engineering-exploration)
 * [1715](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1715:-Information-gathering#engineering-exploration)
 
-***<ins>PROBLEM DEFINATION</ins>***
+****<ins>2.PROBLEM DEFINATION</ins>****
 * [TASK A](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-a-identifying-the-users)
 * [TASK B.1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b1-questions-and-answer-for-user-1teachers)
 * [TASK B.2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b2-questions-and-answer-for-user-2students)
@@ -17,18 +17,18 @@
 * [TASK E](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-e-combine-functions-for-user-01-and-user-02)
 * [TASK F](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-f-combined-problem-definition-for-both-users)
 
-****<ins>2.CONCEPT GENERATION AND PRODUCT ARCHITECTURE</ins>****
-
-***PRODUCT ARCHITECTURE***
-* [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
-* [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
-* [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
+****<ins>3.CONCEPT GENERATION AND PRODUCT ARCHITECTURE</ins>****
 
 ***CONCEPT GENERATION***
 * [IDENTIFY FUNCTION](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#identify-the-function)
 * [FUNCTION TREE](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#function-tree)
 * [MORPHOLOGICAL CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#activity-3-morphological-chart)
 * [4 CONCEPTS](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#activity-4-which-means-have-you-used-in-the-concept)
+
+***PRODUCT ARCHITECTURE***
+* [FUNCTION CLUSTERING](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#function-clustering)
+* [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
+* [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
 ****CONCEPT SELECTION****
 * [PUGH CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#pugh-chart)
