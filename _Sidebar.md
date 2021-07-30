@@ -2,13 +2,13 @@
 
 ****[TEAM INFO](https://github.com/Q-division-2020-2021-even/Repo-05/wiki#student-information)****
 
-****<ins>1. GATHERING PERTINENT INFORMATION</ins>****
+****1.<ins>GATHERING PERTINENT INFORMATION</ins>****
 * [1702](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1702:-Information-Gathering#engineering-exploration)
 * [1707](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1707:-Information-Gathering#engineering-exploration)
 * [1708](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1708:-Information-Gathering#engineering-exploration)
 * [1715](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1715:-Information-gathering#engineering-exploration)
 
-****<ins>2.PROBLEM DEFINATION</ins>****
+****2.<ins>PROBLEM DEFINATION</ins>****
 * [TASK A](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-a-identifying-the-users)
 * [TASK B.1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b1-questions-and-answer-for-user-1teachers)
 * [TASK B.2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-b2-questions-and-answer-for-user-2students)
@@ -17,7 +17,7 @@
 * [TASK E](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-e-combine-functions-for-user-01-and-user-02)
 * [TASK F](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-f-combined-problem-definition-for-both-users)
 
-****<ins>3.CONCEPT GENERATION AND PRODUCT ARCHITECTURE</ins>****
+****3.<ins>CONCEPT GENERATION AND PRODUCT ARCHITECTURE</ins>****
 
 ***CONCEPT GENERATION***
 * [IDENTIFY FUNCTION](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Concept-Generation#identify-the-function)
@@ -30,13 +30,16 @@
 * [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
 * [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
-****4.CONCEPT EVALUATION AND SELECTED CONCEPT****
+****4.<ins>CONCEPT EVALUATION AND SELECTED CONCEPT</ins>****
 
-***CONCEPT SELECTION***
+***CONCEPT EVALUATION***
 * [PUGH CHART](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#pugh-chart)
 * [TASK 1](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-1-assign-weights-to-the-objectives)
 * [TASK 2](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-2-write-pugh-chart-for-the-alternative-designs)
 * [TASK 3](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/ED4-PUGH-CHART#task-3-justification-for-the-scores-given)
+
+
+***CONCEPT SELECTION***
 * [SELECTED DESIGN](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2015.09.17.png)
 
 
