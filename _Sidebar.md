@@ -1,12 +1,22 @@
 ****TEAM 5****
 
+
+
 ****[TEAM INFO](https://github.com/Q-division-2020-2021-even/Repo-05/wiki#student-information)****
+
+
+
 
 ****1.<ins>GATHERING PERTINENT INFORMATION</ins>****
 * [1702](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1702:-Information-Gathering#engineering-exploration)
 * [1707](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1707:-Information-Gathering#engineering-exploration)
 * [1708](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1708:-Information-Gathering#engineering-exploration)
 * [1715](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/1715:-Information-gathering#engineering-exploration)
+
+
+
+
+
 
 ****2.<ins>PROBLEM DEFINATION</ins>****
 * [TASK A](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-a-identifying-the-users)
@@ -16,6 +26,11 @@
 * [TASK D](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-d-common-objectives-from-user-1-and-user-2)
 * [TASK E](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-e-combine-functions-for-user-01-and-user-02)
 * [TASK F](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Problem-Definition-(Task-A,-B,-C,-D,-E-&-F)#task-f-combined-problem-definition-for-both-users)
+
+
+
+
+
 
 ****3.<ins>CONCEPT GENERATION AND PRODUCT ARCHITECTURE</ins>****
 
@@ -30,6 +45,11 @@
 * [IDENTIFIED SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#identified-subsystems)
 * [INTERACTION BETWEEN SUB-SYSTEM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/PRODUCT-ARCHITECTURE#interaction-between-subsystems)
 
+
+
+
+
+
 ****4.<ins>CONCEPT EVALUATION AND SELECTED CONCEPT</ins>****
 
 ***Concept Evaluation***
@@ -40,6 +60,12 @@
 
 ***Concept Selection***
 * [SELECTED DESIGN](https://github.com/Q-division-2020-2021-even/Repo-05/blob/main/Screenshot%201943-03-26%20at%2015.09.17.png)
+
+
+
+
+
+
 
 ****5.<ins>VIRTUAL IMPLEMENTATION</ins>****
 
