@@ -84,7 +84,7 @@
 
 ***d) BOM of each subsystem and  entire system***
 * [SUB-SYSTEM WISE BOM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-Subsystem-Deliverables#bill-of-material-subsystems)
-* [ENTIRE SYSTEM BILL OF MATERIAL](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#bill-of-material)
+* [ENTIRE SYSTEM BOM](https://github.com/Q-division-2020-2021-even/Repo-05/wiki/Modeling-System-Intergration#bill-of-material)
 
 
 
